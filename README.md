@@ -8,13 +8,19 @@ Btechnics IOT is een desktop applicatie die fungeert als slimme wrapper rond het
 
 ## Installatie
 
-De installers voor macOS (signed en notarized) en Windows zijn beschikbaar onder de [Releases](https://github.com/bogaertm/btechnics-iot-app/releases) pagina.
+Download de nieuwste versie rechtstreeks:
 
-Kies de juiste download voor jouw platform:
+**macOS** (Intel en Apple Silicon, macOS 13 Ventura of nieuwer): [Btechnics-IOT-Mac.dmg](https://github.com/bogaertm/btechnics-iot-app/releases/latest/download/Btechnics-IOT-Mac.dmg)
 
-**macOS**: Btechnics IOT [versie] universal mac.zip (werkt zowel op Intel als Apple Silicon)
+**Windows** (64 bit): [Btechnics-IOT-Windows-Setup.exe](https://github.com/bogaertm/btechnics-iot-app/releases/latest/download/Btechnics-IOT-Windows-Setup.exe)
 
-**Windows**: Btechnics IOT Setup [versie].exe
+Alle versies staan onder [Releases](https://github.com/bogaertm/btechnics-iot-app/releases).
+
+## Systeemvereisten
+
+Vanaf versie 3.8.0 vraagt de app op de Mac minstens macOS 13 Ventura.
+
+Gebruik je nog macOS 12 Monterey? Installeer dan versie 3.7.4, de laatste versie voor macOS 12, met de nieuwste veiligheidsupdates voor dat systeem: [Btechnics-IOT-Mac.dmg (v3.7.4)](https://github.com/bogaertm/btechnics-iot-app/releases/download/v3.7.4/Btechnics-IOT-Mac.dmg). Een Mac op macOS 12 die nog op 3.7.3 of ouder staat, krijgt 3.7.4 niet automatisch en moet die eenmalig zelf installeren.
 
 ## Auto update
 
